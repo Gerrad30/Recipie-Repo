@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Young Serif";
+  background-color: hsl(29, 53%, 90%);
+  font-size: 0.8em;
+}
+
+.website_body {
+  background-color: white;
+  margin: 5.5rem 0 5.5rem 0;
+  border-radius: 10px;
+  padding: 1.8rem;
+  width: 38%;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.img_header {
+  width: 100%;
+}
+.image {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.heading_omlet {
+  color: hsl(330, 2%, 18%);
+  font-size: 1.8em;
+  font-weight: 580;
+}
+
+.description_omlet {
+  color: hsl(40, 3%, 38%);
+  font-size: 0.9em;
+  font-weight: 90;
+}
+
+.prep {
+  margin: 0.8rem 0 0 0;
+  background-color: hsl(322, 100%, 98%);
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+}
+
+.prep_heading {
+  font-size: 1.3em;
+  color: hsl(336, 44%, 32%);
+}
+
+.prep_list,
+.ingredient_list {
+  color: hsl(40, 3%, 38%);
+  font-size: 1em;
+  font-weight: 90;
+  margin: 0 0 0 1.8rem;
+}
+
+.prep_list li::marker {
+  color: hsl(336, 44%, 32%);
+}
+
+.prep_list li,
+.ingredient_list li {
+  font-size: 1em;
+  color: hsl(40, 3%, 38%);
+  font-weight: 100;
+  line-height: 1.9rem;
+}
+
+.prep_list li span {
+  font-weight: 700;
+  color: hsl(330, 2%, 18%);
+}
+
+.ingredient {
+  padding: 0.8rem 0 0 0;
+}
+
+.ingredient_heading,
+.instruction_heading,
+.nutrition_heading {
+  color: hsl(15, 46%, 35%);
+  font-size: 1.8em;
+  font-weight: 580;
+}
+
+.ingredient_list li::marker {
+  color: hsl(15, 46%, 35%);
+}
+
+hr {
+  margin: 1.2rem 0 1.2rem 0;
+}
+
+.instruction_heading {
+  margin-bottom: 0.9rem;
+}
+
+.instruction_list {
+  margin: 0 0 0 1rem;
+  color: hsl(40, 3%, 38%);
+  font-size: 1em;
+  font-weight: 90;
+}
+
+.instruction_list li {
+  margin: 0 0 0.8rem 0;
+}
+
+.instruction_list span {
+  font-weight: 700;
+  color: hsl(330, 2%, 18%);
+}
+
+.instruction_list li::marker {
+  color: hsl(15, 46%, 35%);
+  font-size: 0.8rem;
+  font-weight: 900;
+}
+
+.nutrition_heading {
+  margin-bottom: 0.8rem;
+}
+
+.nutrition_paragraph {
+  color: hsl(40, 3%, 38%);
+  font-size: 1em;
+  font-weight: 90;
+  margin-bottom: 0.8rem;
+}
+
+.nutrition_table {
+  width: 100%;
+}
+
+.nutrition_table th {
+  color: hsl(40, 3%, 38%);
+  font-size: 1.2em;
+  font-weight: 100;
+  text-align: left;
+  padding-left: 1.4rem;
+}
+
+.nutrition_table td {
+  color: hsl(15, 46%, 35%);
+  font-size: 1.3em;
+  font-weight: 580;
+}
+
+@media (miin-width:289px) and (max-wdth: 1020px) {
+  .website_body {
+    width: 80%;
+  }
+}
+
+@media (max-width: 788px) {
+  .website_body {
+    width: 100%;
+    margin: 0;
+    padding: 1.5rem;
+    border-radius: 0;
+  }
+}
